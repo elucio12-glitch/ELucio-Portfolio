@@ -1,0 +1,118 @@
+/* CSS by Erika Lucio */
+/* Color Palette 
+grapefruit pink= #D16666
+smoke= #F2F3F4
+fog= #C1C1C1
+navy= #163C57
+dark navy: #102B3E
+matcha= #A9C638
+*/
+
+/* Google Fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
+/* GLOBAL (base) MOBILE FIRST */
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    background-color: #F2F3F4;
+    color: #163C57;
+    margin: 0;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+img {
+    display: block;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.eyebrow {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.intro {
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    text-align: center;
+}
+
+header {
+    background-color: #163C57;
+    color: #F2F3F4;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+.home header h1:hover {
+    color: #A9C638;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+nav {
+    background-color: #163C57;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+nav a {
+    display: block;
+    color: #F2F3F4;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+}
+
+nav a:hover {
+    color: #A9C638;
+}
+
+nav a[aria-current="page"] {
+    color: #A9C638;
+    text-decoration: underline;
+}
+
+.home {
+    background-color: #D16666;
+    color: #102B3E;
+}
